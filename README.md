@@ -1,6 +1,8 @@
+
+
 # Redirect YouTube Live Chat [![Discord](https://img.shields.io/discord/712850672223125565?color=0C306A&label=WimpysWorld%20Discord&logo=Discord&logoColor=ffffff&style=flat-square)](https://discord.gg/KcEGTDEhZK)
 
-A simple Python 🐍 server that redirects to a YouTube 📺 channel's most recent
+A simple Python 3 🐍 server that redirects to a YouTube 📺 channel's most recent
 live chat 💬 URL.
 
 This script is primarily intended to run as a local server that can be embedded
